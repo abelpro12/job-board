@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Opportunities - Seattle Academy</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <a href="index.html">
+                    <span class="logo-icon">🎓</span>
+                    <span class="logo-text">Seattle Academy</span>
+                </a>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="jobs.html" class="nav-link active">Careers</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+                <li><a href="admin/login.html" class="nav-link admin-link">Admin</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Career Opportunities</h1>
+            <p>Join our team of dedicated educators and make a difference</p>
+        </div>
+    </section>
+
+    <!-- Jobs Section -->
+    <section class="jobs-section">
+        <div class="container">
+            <!-- Filters -->
+            <div class="jobs-filters">
+                <div class="filter-group">
+                    <label for="search">Search Jobs</label>
+                    <input type="text" id="search" placeholder="Search by title or keyword...">
+                </div>
+                <div class="filter-group">
+                    <label for="department">Department</label>
+                    <select id="department">
+                        <option value="">All Departments</option>
+                        <option value="Mathematics">Mathematics</option>
+                        <option value="Science">Science</option>
+                        <option value="English">English</option>
+                        <option value="History">History</option>
+                        <option value="Arts">Arts</option>
+                        <option value="Physical Education">Physical Education</option>
+                        <option value="Administration">Administration</option>
+                        <option value="Support Staff">Support Staff</option>
+                    </select>
+                </div>
+                <div class="filter-group">
+                    <label for="jobType">Job Type</label>
+                    <select id="jobType">
+                        <option value="">All Types</option>
+                        <option value="Full-time">Full-time</option>
+                        <option value="Part-time">Part-time</option>
+                        <option value="Contract">Contract</option>
+                        <option value="Substitute">Substitute</option>
+                    </select>
+                </div>
+                <button id="clearFilters" class="btn btn-secondary">Clear Filters</button>
+            </div>
+
+            <!-- Jobs Results -->
+            <div class="jobs-results">
+                <div class="results-header">
+                    <span id="resultsCount">Loading positions...</span>
+                    <div class="view-toggle">
+                        <button id="gridView" class="view-btn active">Grid</button>
+                        <button id="listView" class="view-btn">List</button>
+                    </div>
+                </div>
+
+                <div id="jobsContainer" class="jobs-grid">
+                    <!-- Jobs will be dynamically loaded here -->
+                </div>
+
+                <div class="load-more">
+                    <button id="loadMore" class="btn btn-primary" style="display: none;">Load More Positions</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🎓</span>
+                        <span class="logo-text">Seattle Academy</span>
+                    </div>
+                    <p>Inspiring future educators and empowering student success through excellence in education.</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="jobs.html">Career Opportunities</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="index.html#contact">Contact</a></li>
+                        <li><a href="admin/login.html">Staff Portal</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact Info</h3>
+                    <ul>
+                        <li>📍 1234 Education Blvd, Seattle, WA 98101</li>
+                        <li>📞 (206) 555-0123</li>
+                        <li>✉️ careers@seattleacademy.edu</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#" class="social-link">📘</a>
+                        <a href="#" class="social-link">🐦</a>
+                        <a href="#" class="social-link">💼</a>
+                        <a href="#" class="social-link">📷</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Seattle Academy. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/jobs.js"></script>
+</body>
+</html>
